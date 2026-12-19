@@ -1,8 +1,8 @@
 cask "bikkuri-blog" do
-  version "0.1.2"
-  sha256 "b2f2aacf2f5900b1d8b89b7b10edeea16eaf052f24702ae5f944dbff6a67f850"
+  version "0.1.3"
+  sha256 "e47ac40ae9e2582412fc4b082514e7eaf924dd22a1fcfbe4811a763222900ba0"
 
-  url "https://github.com/moshi2dev/bikkuri.blog/releases/download/desktop-v#{version}/bikkuri.blog_0.1.2_aarch64.dmg"
+  url "https://github.com/moshi2dev/bikkuri.blog/releases/download/desktop-v#{version}/bikkuri.blog_0.1.3_aarch64.dmg"
   name "bikkuri.blog"
   desc "Generative UI blog client for Nostr"
   homepage "https://github.com/moshi2dev/bikkuri.blog"
